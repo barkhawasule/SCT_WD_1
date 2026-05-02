@@ -1,0 +1,50 @@
+body {
+    font-family: Arial;
+    background: #0f172a;
+    color: white;
+    text-align: center;
+    margin-top: 100px;
+}
+
+h1 {
+    margin-bottom: 20px;
+}
+
+#display {
+    font-size: 40px;
+    margin: 20px;
+}
+
+button {
+    padding: 10px 20px;
+    margin: 5px;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.start {
+    background: green;
+    color: white;
+}
+
+.pause {
+    background: orange;
+    color: white;
+}
+
+.reset {
+    background: red;
+    color: white;
+}
+
+.lap {
+    background: blue;
+    color: white;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
